@@ -1296,3 +1296,8 @@ body.home .pc-teaser p{margin:0;color:#4a6168;font-size:.92rem;max-width:46ch}
 @media(min-width:1181px){.sv2-header .mainnav{justify-content:flex-start}}
 @media(min-width:1181px) and (max-width:1320px){.sv2-pill-check{padding:.62rem}.sv2-pill-check span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 @media(min-width:1321px){header.site.sv2-header .wrap{width:min(1500px,100% - 3rem);max-width:1500px}.sv2-header .sv2-pill-cta{width:17.75rem}}
+
+/* Tagline bricht um statt unter das Menue zu laufen (19.12.2026) */
+@media(min-width:1181px) and (max-width:1440px){header.site.sv2-header .brand small{display:none}}
+@media(min-width:1441px){header.site.sv2-header .brand small{white-space:normal;max-width:10.5rem}.sv2-header .brand{min-width:10.5rem}}
+@media(min-width:1441px){.sv2-header .mainnav{margin-left:1.6rem}}
