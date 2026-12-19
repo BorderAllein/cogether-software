@@ -19,6 +19,7 @@ CoGether verbindet Klient:innen, Termine, Learning, Programme, Aufgaben und Vert
 
 ## Weitere Seiten
 
+- [Software-Konzeption](https://cogether-software.de/software-konzeption/): von der Software-Idee zum umsetzungsreifen Konzept (Anforderungen, Screens, Daten- und Systemkonzept, Technik-Empfehlung, Kosten- und Zeitrahmen, Umsetzungsplan) mit Begleitung bis zur Abnahme.
 - [Startseite](https://cogether-software.de/): Überblick, Vergleich der Stufen, häufige Fragen.
 - [Warum CoGether](https://cogether-software.de/warum-cogether/): Entstehung aus dem Podcast Border Allein, Haltung und Ecosystem.
 - [Karriere / Vertrieb](https://cogether-software.de/vertrieb/): Bewerbung als Vertriebspartner:in bei CoGether, Premium-Vertrieb ohne Druck mit klarer Verantwortung.
